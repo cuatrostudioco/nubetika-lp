@@ -221,7 +221,7 @@
     const ctx = canvas.getContext("2d");
     const size = parseFloat(canvas.dataset.size);
     const gap = parseFloat(canvas.dataset.gap);
-    const colors = ["#7d03d9", "#9d4dff"];
+    const colors = ["#1d4ed8", "#004bfc"];
     let w = 0, h = 0, dpr = 1, dots = [], visible = false, raf = 0;
     const mouse = { x: -9999, y: -9999 };
 
